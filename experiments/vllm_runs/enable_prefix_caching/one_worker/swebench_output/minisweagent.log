@@ -1,0 +1,178 @@
+2026-12-17 20:27:06,821 - minisweagent - INFO - Loading dataset princeton-nlp/SWE-Bench_Verified, split test...
+2026-12-17 20:27:10,571 - minisweagent - INFO - Instance slice: 500 -> 25 instances
+2026-12-17 20:27:10,571 - minisweagent - INFO - Running on 25 instances...
+2026-12-17 20:27:10,572 - minisweagent - INFO - Building agent config from specs: ['../../../../configs/swebench.yaml']
+2026-12-17 20:27:12,001 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-caf25c80 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 2h
+2026-12-17 20:27:12,158 - minisweagent.environment - INFO - Started container minisweagent-caf25c80 with ID edbbcd5e2fd1a3f7c4d2fdb9d23d69670e2f8bb902cb924e75bd1372d89f9824
+2026-12-17 20:28:51,652 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-12907/astropy__astropy-12907.traj.json'
+2026-12-17 20:28:51,654 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-74b81020 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13033:latest sleep 2h
+2026-12-17 20:28:51,821 - minisweagent.environment - INFO - Started container minisweagent-74b81020 with ID 7c863b76f667e17987a10bd781d2ddecf5b8b2338ce650c6884f46be3facebca
+2026-12-17 20:31:33,424 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13033/astropy__astropy-13033.traj.json'
+2026-12-17 20:31:33,428 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-2c58d4f7 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13236:latest sleep 2h
+2026-12-17 20:31:33,568 - minisweagent.environment - INFO - Started container minisweagent-2c58d4f7 with ID 54d13f372ec9e0fd4819e1d2db9c2784cab979a058ad05bc8c5bc35c8a0616e5
+2026-12-17 20:32:52,632 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13236/astropy__astropy-13236.traj.json'
+2026-12-17 20:32:52,635 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-2be439e7 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13398:latest sleep 2h
+2026-12-17 20:32:52,798 - minisweagent.environment - INFO - Started container minisweagent-2be439e7 with ID 772035ac2c8bebb11a41fd0b5f6223309b1867347d89961f97c44e2f35cae3ee
+2026-12-17 20:34:03,346 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13398/astropy__astropy-13398.traj.json'
+2026-12-17 20:34:03,349 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-4fd893cc -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13453:latest sleep 2h
+2026-12-17 20:34:03,498 - minisweagent.environment - INFO - Started container minisweagent-4fd893cc with ID 108c58bfc9cb171fbbb81eb0c0173af18b0dab7166c453d0482eddef8b1cea78
+2026-12-17 20:37:22,791 - minisweagent - ERROR - Error processing instance astropy__astropy-13453: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 50000 tokens. However, your prompt contains at least 50001 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=50001)
+Traceback (most recent call last):
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1018, in completion
+    raise e
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 950, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/litellm_core_utils/logging_utils.py", line 461, in sync_wrapper
+    result: Final = func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 692, in make_sync_openai_chat_completion_request
+    openai_client.post(
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/openai/_base_client.py", line 1640, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/openai/_base_client.py", line 1251, in request
+    result, response = self._request_with_retries(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/openai/_base_client.py", line 1399, in _request_with_retries
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - This model's maximum context length is 50000 tokens. However, your prompt contains at least 50001 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=50001)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/main.py", line 6913, in completion
+    response = _complete_custom_openai(_dispatch_ctx)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/main.py", line 3183, in _complete_custom_openai
+    raise e
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/main.py", line 3155, in _complete_custom_openai
+    response = openai_chat_completions.completion(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1029, in completion
+    raise OpenAIError(
+litellm.llms.openai.common_utils.OpenAIError: Error code: 400 - This model's maximum context length is 50000 tokens. However, your prompt contains at least 50001 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=50001)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/run/benchmarks/swebench.py", line 154, in process_instance
+    info = agent.run(task)
+           ^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/agents/default.py", line 98, in run
+    self.step()
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/run/benchmarks/utils/common.py", line 17, in step
+    return super().step()
+           ^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/agents/default.py", line 128, in step
+    return self.execute_actions(self.query())
+                                ^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/agents/default.py", line 149, in query
+    message = self.model.query(self.messages)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 82, in query
+    for attempt in retry(logger=logger, abort_exceptions=self.abort_exceptions):
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/tenacity/__init__.py", line 514, in __iter__
+    do = self.iter(retry_state=retry_state)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/tenacity/__init__.py", line 440, in iter
+    result = action(retry_state)
+             ^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/tenacity/__init__.py", line 462, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 84, in query
+    response = self._query(self._prepare_messages_for_api(messages), **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/minisweagent/models/litellm_model.py", line 66, in _query
+    return litellm.completion(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/chat_completions/dispatch.py", line 119, in completion
+    return _DISPATCH.run(
+           ^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/rust_bridge/dispatch.py", line 72, in run
+    return python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/utils.py", line 2767, in wrapper
+    raise e
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/utils.py", line 2580, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/main.py", line 7044, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3296, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3027, in exception_type
+    _map_openai_exception(
+  File "/home/dzigen/miniconda3/envs/kvcache_env/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 497, in _map_openai_exception
+    raise ContextWindowExceededError(
+litellm.exceptions.ContextWindowExceededError: litellm.ContextWindowExceededError: litellm.BadRequestError: ContextWindowExceededError: OpenAIException - This model's maximum context length is 50000 tokens. However, your prompt contains at least 50001 input tokens, which exceeds this limit even without any output tokens. Please reduce the length of the input prompt. (parameter=input_tokens, value=50001)
+2026-12-17 20:37:22,812 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13453/astropy__astropy-13453.traj.json'
+2026-12-17 20:37:22,814 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-a51a0098 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13579:latest sleep 2h
+2026-12-17 20:37:22,970 - minisweagent.environment - INFO - Started container minisweagent-a51a0098 with ID 7cbc82aaef472a7bed8ba1f4330216b8c4fec55e8198396309af463d89e71084
+2026-12-17 20:40:58,886 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13579/astropy__astropy-13579.traj.json'
+2026-12-17 20:40:58,890 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-017d5b3e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13977:latest sleep 2h
+2026-12-17 20:40:59,030 - minisweagent.environment - INFO - Started container minisweagent-017d5b3e with ID c6ff2b042e407acbf034e78cf10da7857fa6f77aa92da7640d636256644250d8
+2026-12-17 20:43:22,864 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13977/astropy__astropy-13977.traj.json'
+2026-12-17 20:43:22,868 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-3eee9a73 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14096:latest sleep 2h
+2026-12-17 20:43:23,020 - minisweagent.environment - INFO - Started container minisweagent-3eee9a73 with ID a8d07b9c7d9cf2c8d4c5e418ec842368d73831ecf54012652cc13df2071ae0d9
+2026-12-17 20:45:52,379 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14096/astropy__astropy-14096.traj.json'
+2026-12-17 20:45:52,383 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-25fad5b3 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14182:latest sleep 2h
+2026-12-17 20:45:52,532 - minisweagent.environment - INFO - Started container minisweagent-25fad5b3 with ID 5f2c065145c6de8c6ec01d9c34ebbf12c1821c669b5c0fe5bdae5a60457440c4
+2026-12-17 20:46:24,969 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14182/astropy__astropy-14182.traj.json'
+2026-12-17 20:46:24,972 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-6e696727 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14309:latest sleep 2h
+2026-12-17 20:46:25,122 - minisweagent.environment - INFO - Started container minisweagent-6e696727 with ID 0ae77cd1a3aa098ac889450ab1ba899d24994d3cd7d6b38028e5044b7161cc3d
+2026-12-17 20:46:56,459 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14309/astropy__astropy-14309.traj.json'
+2026-12-17 20:46:56,464 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-a0427024 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14365:latest sleep 2h
+2026-12-17 20:46:56,605 - minisweagent.environment - INFO - Started container minisweagent-a0427024 with ID 91b4e6070dcf22758a48b2daaa55773db3c8092abc1d375d183c3701e5c989fe
+2026-12-17 20:48:17,328 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14365/astropy__astropy-14365.traj.json'
+2026-12-17 20:48:17,333 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c975bd26 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14369:latest sleep 2h
+2026-12-17 20:48:17,482 - minisweagent.environment - INFO - Started container minisweagent-c975bd26 with ID 4c0408fbaadf29000377d3ec1c89b0ee1aacf2168f9ee85555c552f7cc2b9714
+2026-12-17 20:51:21,338 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14369/astropy__astropy-14369.traj.json'
+2026-12-17 20:51:21,342 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-91156aff -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14508:latest sleep 2h
+2026-12-17 20:51:21,484 - minisweagent.environment - INFO - Started container minisweagent-91156aff with ID ef9ec7ba785eaacba2bdcf2ab7aca75a87a91a4c384da5f5135b2064c381589f
+2026-12-17 20:52:36,656 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14508/astropy__astropy-14508.traj.json'
+2026-12-17 20:52:36,660 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-ba71fa7f -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14539:latest sleep 2h
+2026-12-17 20:52:36,811 - minisweagent.environment - INFO - Started container minisweagent-ba71fa7f with ID 1b922df0908e0f4f4e51eead1be32c30a852e4a1b3ffd31c27e360fe05e41345
+2026-12-17 20:55:07,235 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14539/astropy__astropy-14539.traj.json'
+2026-12-17 20:55:07,238 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c5167021 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14598:latest sleep 2h
+2026-12-17 20:55:07,393 - minisweagent.environment - INFO - Started container minisweagent-c5167021 with ID e81e226f8ae26aa687b07e75ff21b5dd3ff7a215dab8ef244c2983bae2c18c6e
+2026-12-17 20:57:17,386 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14598/astropy__astropy-14598.traj.json'
+2026-12-17 20:57:17,389 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b272991f -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest sleep 2h
+2026-12-17 20:57:17,539 - minisweagent.environment - INFO - Started container minisweagent-b272991f with ID 1f91c628d6c103e721a2dbea200bd19967902c44584d65f880188d7f40a14808
+2026-12-17 20:58:16,248 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14995/astropy__astropy-14995.traj.json'
+2026-12-17 20:58:16,251 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-9fa00b37 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7166:latest sleep 2h
+2026-12-17 20:58:16,403 - minisweagent.environment - INFO - Started container minisweagent-9fa00b37 with ID 51d02fd6a48622bcec6a7fce61ca6d8d684434c8548c5dfe84d079fd5763b50c
+2026-12-17 20:59:24,421 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7166/astropy__astropy-7166.traj.json'
+2026-12-17 20:59:24,424 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-9b650424 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7336:latest sleep 2h
+2026-12-17 20:59:24,562 - minisweagent.environment - INFO - Started container minisweagent-9b650424 with ID 0cdbbb8a4f0b76a02c828f0452413809b2d985d0035aada0fc9c2e93b8de2cec
+2026-12-17 20:59:51,270 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7336/astropy__astropy-7336.traj.json'
+2026-12-17 20:59:51,275 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-e50ff12d -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7606:latest sleep 2h
+2026-12-17 20:59:51,441 - minisweagent.environment - INFO - Started container minisweagent-e50ff12d with ID a33dc1a1861b567b868c233e1c63711879da39ddb799400105c2e6dfd678addd
+2026-12-17 21:00:34,691 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7606/astropy__astropy-7606.traj.json'
+2026-12-17 21:00:34,694 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-be914108 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7671:latest sleep 2h
+2026-12-17 21:00:34,835 - minisweagent.environment - INFO - Started container minisweagent-be914108 with ID 13aa9cfe9322aeca5a87ed46a070b229ef34804ea474301856d7bbcd71edce94
+2026-12-17 21:01:05,759 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7671/astropy__astropy-7671.traj.json'
+2026-12-17 21:01:05,762 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b55880fc -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-8707:latest sleep 2h
+2026-12-17 21:01:05,920 - minisweagent.environment - INFO - Started container minisweagent-b55880fc with ID fa9f1e0850a0ea2ed7c97ddcb9da488bf9b8effcea0e87e3029b4f85a3cb6b0a
+2026-12-17 21:03:12,149 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-8707/astropy__astropy-8707.traj.json'
+2026-12-17 21:03:12,153 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-be79759e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-8872:latest sleep 2h
+2026-12-17 21:03:12,314 - minisweagent.environment - INFO - Started container minisweagent-be79759e with ID d640f02e8b31173e1feb5d9280e230613e6e9acaed5afc9fe8db21e385f41ac6
+2026-12-17 21:04:28,615 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-8872/astropy__astropy-8872.traj.json'
+2026-12-17 21:04:28,618 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-0acab90b -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10097:latest sleep 2h
+2026-12-17 21:04:28,764 - minisweagent.environment - INFO - Started container minisweagent-0acab90b with ID fa8c90fb3b9ae8a7dae2b88f3e35d128658105f0988ba23710197668263afc94
+2026-12-17 21:06:19,430 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10097/django__django-10097.traj.json'
+2026-12-17 21:06:19,434 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-489aee1e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10554:latest sleep 2h
+2026-12-17 21:06:19,580 - minisweagent.environment - INFO - Started container minisweagent-489aee1e with ID 627743a0d2a9c06bbb2761b440d2ac96d747cfb70b24b9be5bcb803de1ebc8e9
+2026-12-17 21:07:30,173 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10554/django__django-10554.traj.json'
+2026-12-17 21:07:30,177 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-d1689d72 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10880:latest sleep 2h
+2026-12-17 21:07:30,318 - minisweagent.environment - INFO - Started container minisweagent-d1689d72 with ID 19e81f1e3de83b8cd62535bc2ca125bd83bec73084f54b2115d47472c7c3472a
+2026-12-17 21:08:51,483 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10880/django__django-10880.traj.json'
