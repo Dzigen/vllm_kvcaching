@@ -58,3 +58,4 @@ services:
               capabilities: [gpu]
     depends_on:
       - grafana
+
