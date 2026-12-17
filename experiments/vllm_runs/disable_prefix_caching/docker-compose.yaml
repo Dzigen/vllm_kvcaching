@@ -7,7 +7,7 @@ services:
     ports:
       - ${PROMETHEUS_EXTERNAL_PORT}:9090
     volumes:
-      - ${PROMETHEUS_CONFIG}:/etc/prometheus/prometheus.yml
+      - ${PROMETHEUS_CONFIG_PATH}:/etc/prometheus/prometheus.yml
       - ${PROMETHEUS_EXTERNAL_VOLUME}:/prometheus/
 
   grafana:
