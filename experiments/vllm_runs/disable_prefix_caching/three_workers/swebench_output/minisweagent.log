@@ -1,0 +1,79 @@
+2026-12-17 22:03:38,743 - minisweagent - INFO - Loading dataset princeton-nlp/SWE-Bench_Verified, split test...
+2026-12-17 22:03:42,150 - minisweagent - INFO - Instance slice: 500 -> 25 instances
+2026-12-17 22:03:42,151 - minisweagent - INFO - Running on 25 instances...
+2026-12-17 22:03:42,151 - minisweagent - INFO - Building agent config from specs: ['../../../../configs/swebench.yaml']
+2026-12-17 22:03:43,687 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c60482d7 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13236:latest sleep 2h
+2026-12-17 22:03:43,688 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-50080c12 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-12907:latest sleep 2h
+2026-12-17 22:03:43,692 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-8eac2d27 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13033:latest sleep 2h
+2026-12-17 22:03:43,868 - minisweagent.environment - INFO - Started container minisweagent-8eac2d27 with ID a1c273ee4db44b9d2702c1af64967cd95ede64b9baa39425428b7b1b387ea0fa
+2026-12-17 22:03:43,874 - minisweagent.environment - INFO - Started container minisweagent-c60482d7 with ID 9735b69006d905fbffa3129e471f0c0ef7b37289cf2c0d31a81559cf0cf5cd0f
+2026-12-17 22:03:43,877 - minisweagent.environment - INFO - Started container minisweagent-50080c12 with ID 2762f3d05fe362a0d943ed30cb536a7af99f26d0ca7aa0b689c5beeceef88b5e
+2026-12-17 22:04:56,344 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13236/astropy__astropy-13236.traj.json'
+2026-12-17 22:04:56,348 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-49d5ec1f -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13398:latest sleep 2h
+2026-12-17 22:04:56,510 - minisweagent.environment - INFO - Started container minisweagent-49d5ec1f with ID 2fb80803b038d973bfe52997765d8f4e9e58aefa6f4786d089765961d6467850
+2026-12-17 22:06:40,403 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13033/astropy__astropy-13033.traj.json'
+2026-12-17 22:06:40,406 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-f674d481 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13453:latest sleep 2h
+2026-12-17 22:06:40,545 - minisweagent.environment - INFO - Started container minisweagent-f674d481 with ID a1383d429c9ae87be5dd0be6b3ccedba32650f157f7af7176e2a47e7cdc29711
+2026-12-17 22:07:02,422 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13398/astropy__astropy-13398.traj.json'
+2026-12-17 22:07:02,426 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-364e3204 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13579:latest sleep 2h
+2026-12-17 22:07:02,602 - minisweagent.environment - INFO - Started container minisweagent-364e3204 with ID 4aaddce1113b8d308f1722e33145779d63a46bd73dd2df99134f8b91edb47f90
+2026-12-17 22:07:16,810 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-12907/astropy__astropy-12907.traj.json'
+2026-12-17 22:07:16,813 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b2dc1be3 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-13977:latest sleep 2h
+2026-12-17 22:07:16,956 - minisweagent.environment - INFO - Started container minisweagent-b2dc1be3 with ID 7077ef6283bd04a907b79a65cfbca579daa2f0c113e124eaafb72e8ebbf2b012
+2026-12-17 22:13:01,795 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13977/astropy__astropy-13977.traj.json'
+2026-12-17 22:13:01,799 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-317aebe5 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14096:latest sleep 2h
+2026-12-17 22:13:01,959 - minisweagent.environment - INFO - Started container minisweagent-317aebe5 with ID 06559bd3ad90cdca623278caad481ce88e963949dfb790c91ea7256849cee380
+2026-12-17 22:13:54,215 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13579/astropy__astropy-13579.traj.json'
+2026-12-17 22:13:54,220 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-98753c05 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14182:latest sleep 2h
+2026-12-17 22:13:54,371 - minisweagent.environment - INFO - Started container minisweagent-98753c05 with ID b6d4783929a8f47b057b2f46d412d94e9bf1a1ab5324485c53ef16461804a72d
+2026-12-17 22:17:14,333 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-13453/astropy__astropy-13453.traj.json'
+2026-12-17 22:17:14,337 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b918200a -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14309:latest sleep 2h
+2026-12-17 22:17:14,482 - minisweagent.environment - INFO - Started container minisweagent-b918200a with ID 6fee23b7803f516fbb55d8cb4fcbe075c7bf7e763e130530cb126ab9dcc6d8f5
+2026-12-17 22:18:23,706 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14096/astropy__astropy-14096.traj.json'
+2026-12-17 22:18:23,710 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-b8cf72cc -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14365:latest sleep 2h
+2026-12-17 22:18:23,867 - minisweagent.environment - INFO - Started container minisweagent-b8cf72cc with ID a11d19f639cd869f34c1be09342ba75de513e026acb55ac1737136cf03f6db73
+2026-12-17 22:18:36,864 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14309/astropy__astropy-14309.traj.json'
+2026-12-17 22:18:36,870 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-9038d55c -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14369:latest sleep 2h
+2026-12-17 22:18:37,043 - minisweagent.environment - INFO - Started container minisweagent-9038d55c with ID 852767ef9c021a5d9970df12c87e7bcbc646236a0b5bd6d2b3c996c147b0d6ca
+2026-12-17 22:20:27,757 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14365/astropy__astropy-14365.traj.json'
+2026-12-17 22:20:27,762 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-ceca23c2 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14508:latest sleep 2h
+2026-12-17 22:20:27,907 - minisweagent.environment - INFO - Started container minisweagent-ceca23c2 with ID 1f80ca74cc11d94df69d87b12def73ca61faab3dd6bb90b80cb35ce9680e4807
+2026-12-17 22:20:41,501 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14182/astropy__astropy-14182.traj.json'
+2026-12-17 22:20:41,505 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-62606985 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14539:latest sleep 2h
+2026-12-17 22:20:41,665 - minisweagent.environment - INFO - Started container minisweagent-62606985 with ID e27111a9569b832f6b020403d3daed6dd1400edc01d4f8b4ef84f6e59ce9698e
+2026-12-17 22:22:58,362 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14508/astropy__astropy-14508.traj.json'
+2026-12-17 22:22:58,368 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-aa99cfd2 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14598:latest sleep 2h
+2026-12-17 22:22:58,522 - minisweagent.environment - INFO - Started container minisweagent-aa99cfd2 with ID 0e3887abc955b12eb01943e8f2482697c9564d974d0fb403e6b8b0e391fe9cde
+2026-12-17 22:23:32,542 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14539/astropy__astropy-14539.traj.json'
+2026-12-17 22:23:32,546 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-2d50e51f -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-14995:latest sleep 2h
+2026-12-17 22:23:32,699 - minisweagent.environment - INFO - Started container minisweagent-2d50e51f with ID bd15893530db9af97d49091efc53fc45dfa0e2027a410cc0bf2e6f9758dfc360
+2026-12-17 22:24:53,749 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14369/astropy__astropy-14369.traj.json'
+2026-12-17 22:24:53,753 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-bb880632 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7166:latest sleep 2h
+2026-12-17 22:24:53,897 - minisweagent.environment - INFO - Started container minisweagent-bb880632 with ID 222a6773cd1435f295fab221287d6a802e946c5fd8edf67f37c040a81b75207e
+2026-12-17 22:27:17,238 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14995/astropy__astropy-14995.traj.json'
+2026-12-17 22:27:17,243 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-c047041d -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7336:latest sleep 2h
+2026-12-17 22:27:17,412 - minisweagent.environment - INFO - Started container minisweagent-c047041d with ID 02abe21ee909bee8c89a4b8e9981200b9d0626a37f35dbf8a94e0a7c8db36487
+2026-12-17 22:27:52,892 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7166/astropy__astropy-7166.traj.json'
+2026-12-17 22:27:52,895 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-152023eb -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7606:latest sleep 2h
+2026-12-17 22:27:53,059 - minisweagent.environment - INFO - Started container minisweagent-152023eb with ID 19a08184f57d4195676566ce84e3aade1dc8a3bcab70241da4fac092cb555d55
+2026-12-17 22:28:47,385 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7336/astropy__astropy-7336.traj.json'
+2026-12-17 22:28:47,390 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-bb7988ce -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-7671:latest sleep 2h
+2026-12-17 22:28:47,545 - minisweagent.environment - INFO - Started container minisweagent-bb7988ce with ID 8b374e5cadd6ba7fb5dff16637b41615146e4c0eeca16d764085039b4c83e508
+2026-12-17 22:30:03,216 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-14598/astropy__astropy-14598.traj.json'
+2026-12-17 22:30:03,220 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-105c77ba -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-8707:latest sleep 2h
+2026-12-17 22:30:03,373 - minisweagent.environment - INFO - Started container minisweagent-105c77ba with ID d8cad4d1d44fbc0c42fe35efb3eba3fce1e9dd685255333d7c3b312d6eea825e
+2026-12-17 22:31:01,960 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7671/astropy__astropy-7671.traj.json'
+2026-12-17 22:31:01,965 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-1da72861 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.astropy_1776_astropy-8872:latest sleep 2h
+2026-12-17 22:31:02,133 - minisweagent.environment - INFO - Started container minisweagent-1da72861 with ID 0b1f026b5b40fc1f091c8c9717b2b79c212a9deab9f30bcd3b209502a5514aeb
+2026-12-17 22:31:16,372 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-7606/astropy__astropy-7606.traj.json'
+2026-12-17 22:31:16,375 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-9b1e11f7 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10097:latest sleep 2h
+2026-12-17 22:31:16,552 - minisweagent.environment - INFO - Started container minisweagent-9b1e11f7 with ID 816550d4da60dd4f8335e358fd53efdd94826d5aa7a41395616b1d5bab23b35f
+2026-12-17 22:34:06,905 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10097/django__django-10097.traj.json'
+2026-12-17 22:34:06,911 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-895cf80e -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10554:latest sleep 2h
+2026-12-17 22:34:07,059 - minisweagent.environment - INFO - Started container minisweagent-895cf80e with ID aa1f6ad8928845ba1dee321cca611d94ecf6606cf8f71d20a0487240bb072e2f
+2026-12-17 22:34:16,015 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-8872/astropy__astropy-8872.traj.json'
+2026-12-17 22:34:16,019 - minisweagent.environment - DEBUG - Starting container with command: docker run -d --name minisweagent-5bb99199 -w /testbed --rm docker.io/swebench/sweb.eval.x86_64.django_1776_django-10880:latest sleep 2h
+2026-12-17 22:34:16,177 - minisweagent.environment - INFO - Started container minisweagent-5bb99199 with ID cc6d1e347b3ee704658231ac8d18709034f3b78da6b9b952f2a39fa9bd65f805
+2026-12-17 22:36:31,248 - minisweagent - INFO - Saved trajectory to 'swebench_output/astropy__astropy-8707/astropy__astropy-8707.traj.json'
+2026-12-17 22:36:52,484 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10880/django__django-10880.traj.json'
+2026-12-17 22:37:18,538 - minisweagent - INFO - Saved trajectory to 'swebench_output/django__django-10554/django__django-10554.traj.json'
