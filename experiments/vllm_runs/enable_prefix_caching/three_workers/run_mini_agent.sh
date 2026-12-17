@@ -5,4 +5,4 @@ mini-extra swebench \
   --slice 0:25 \
   --output "./swebench_output" \
   --config "../../../../configs/swebench.yaml" \
-  --workers 2
+  --workers 3
