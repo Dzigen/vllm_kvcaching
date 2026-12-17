@@ -1,0 +1,61 @@
+services:
+  prometheus:
+    image: prom/prometheus:latest
+    hostname: prometheusservice
+    container_name: kvcache_mmenschikov_prometheus
+    user: root
+    ports:
+      - ${PROMETHEUS_EXTERNAL_PORT}:9090
+    volumes:
+      - ${PROMETHEUS_CONFIG}:/etc/prometheus/prometheus.yml
+      - ${PROMETHEUS_EXTERNAL_VOLUME}:/prometheus/
+
+  grafana:
+    image: grafana/grafana:latest
+    hostname: grafanaservice
+    container_name: kvcache_mmenschikov_grafana
+    ports:
+      - ${GRAFANA_EXTERNAL_PORT}:3000
+    volumes:
+      - ${GRAFANA_EXTERNAL_VOLUME}:/var/lib/grafana
+    depends_on:
+      -  prometheus
+
+  vllm:
+    image: vllm/vllm-openai:latest
+    hostname: vllmservice
+    container_name: kvcache_mmenschikov_vllm
+    environment:
+      HF_TOKEN: ${HF_TOKEN}
+      LMCACHE_MAX_LOCAL_CPU_SIZE: 48
+    volumes:
+      - ${VLLM_EXTERNAL_VOLUME}:/root/.cache/huggingface
+    ports:
+      - ${VLLM_EXTERNAL_PORT}:8008
+    command: --model "Qwen/Qwen3-Coder-30B-A3B-Instruct"
+      --gpu-memory-utilization 0.95 
+      --download-dir "/root/.cache/huggingface" 
+      --port 8008
+      --enable-auto-tool-choice  
+      --tool-call-parser qwen3_coder
+      --enable-metrics
+      --log-level DEBUG
+      --enable-per-request-metrics
+      --kv-cache-metrics
+      --enable-prefix-caching 
+      --max-model-len 50k
+    shm_size: "64gb"
+    deploy:
+      resources:
+        limits:
+          cpus: '24'
+          memory: 64G
+        reservations:
+          cpus: '16'
+          memory: 24G
+          devices:
+            - driver: nvidia
+              device_ids: ['${GPU_DEVICE_ID}']
+              capabilities: [gpu]
+    depends_on:
+      - grafana
