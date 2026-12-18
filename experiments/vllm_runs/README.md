@@ -20,44 +20,44 @@
     <td class="tg-bugd">1</td>
     <td class="tg-bugd">disabled</td>
     <td class="tg-bugd">59:49</td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/one_worker/time-series metrics/E2E Request Latency-data-as-joinbyfield-2026-12-18 16_40_51.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/one_worker/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_43_07.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/one_worker/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_43_07.csv">csv-file</a></td>
     <td class="tg-bugd">-</td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/one_worker/time-series metrics/Cache Utilization-data-2026-12-18 16_43_31.csv">csv-file</a></td>
   </tr>
   <tr>
     <td class="tg-bugd">2</td>
     <td class="tg-bugd">1</td>
     <td class="tg-bugd">enabled</td>
     <td class="tg-bugd">41:40</td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/one_worker/time-series metrics/E2E Request Latency-data-as-joinbyfield-2026-12-18 16_46_41.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/one_worker/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_46_52.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/one_worker/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_46_52.csv">csv-file</a></td>
     <td class="tg-bugd">98.3</td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/one_worker/time-series metrics/Cache Utilization-data-2026-12-18 16_47_07.csv">csv-file</a></td>
   </tr>
   <tr>
     <td class="tg-bugd">3</td>
     <td class="tg-bugd">3</td>
     <td class="tg-bugd">disabled</td>
     <td class="tg-bugd">33:36</td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/three_workers/time-series metrics/E2E Request Latency-data-as-joinbyfield-2026-12-18 16_44_53.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/three_workers/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_45_05.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/three_workers/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_45_05.csv">csv-file</a></td>
     <td class="tg-bugd">-</td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="disable_prefix_caching/three_workers/time-series metrics/Cache Utilization-data-2026-12-18 16_45_26.csv">csv-file</a></td>
   </tr>
   <tr>
     <td class="tg-bugd">4</td>
     <td class="tg-bugd">3</td>
     <td class="tg-bugd">enabled</td>
     <td class="tg-bugd">27:22</td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/three_workers/time-series metrics/E2E Request Latency-data-as-joinbyfield-2026-12-18 16_50_29.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/three_workers/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_50_46.csv">csv-file</a></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/three_workers/time-series metrics/Token Throughput-data-as-joinbyfield-2026-12-18 16_50_46.csv">csv-file</a></td>
     <td class="tg-bugd">98.1</td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd"><a href="enable_prefix_caching/three_workers/time-series metrics/Cache Utilization-data-2026-12-18 16_50_56.csv">csv-file</a></td>
   </tr>
 </tbody>
 </table>
