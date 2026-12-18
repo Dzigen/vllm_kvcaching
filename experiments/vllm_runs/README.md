@@ -6,8 +6,8 @@
     <th class="tg-5pe7" colspan="6">Metrics</th>
   </tr>
   <tr>
-    <th class="tg-5pe7">Elapsed Time <br>(min:sec)</th>
-    <th class="tg-5pe7">Latency <br>(sec)</th>
+    <th class="tg-5pe7">Run Elapsed Time <br>(min:sec)</th>
+    <th class="tg-5pe7">E2E Latency <br>(sec)</th>
     <th class="tg-5pe7">Avg Prompt <br>Throughput<br>(tokens/sec<span style="font-weight:bold">)</span></th>
     <th class="tg-5pe7">Avg Generation <br>Throughput <br>(tokens/sec<span style="font-weight:bold">)</span></th>
     <th class="tg-5pe7">Prefix Cache<br>Hit Rate <br>(%)</th>
@@ -34,7 +34,7 @@
     <td class="tg-bugd"></td>
     <td class="tg-bugd"></td>
     <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd">98.3</td>
     <td class="tg-bugd"></td>
   </tr>
   <tr>
@@ -56,7 +56,7 @@
     <td class="tg-bugd"></td>
     <td class="tg-bugd"></td>
     <td class="tg-bugd"></td>
-    <td class="tg-bugd"></td>
+    <td class="tg-bugd">98.1</td>
     <td class="tg-bugd"></td>
   </tr>
 </tbody>
