@@ -18,9 +18,9 @@ Info:
 - Table with runs results: [link](experiments/vllm_runs/README.md)
 - Directories with runs logs and execution scripts: 
     - [prefix_caching=disabled, workers=1] - [link](experiments/vllm_runs/disable_prefix_caching/one_worker)
-    - [prefix_caching=disabled, workers=3] - [link](experiments/vllm_runs/disable_prefix_caching/three_worker)
+    - [prefix_caching=disabled, workers=3] - [link](experiments/vllm_runs/disable_prefix_caching/three_workers)
     - [prefix_caching=enabled, workers=1] - [link](experiments/vllm_runs/enable_prefix_caching/one_worker)
-    - [prefix_caching=enabled, workers=3] - [link](experiments/vllm_runs/enable_prefix_caching/three_worker)
+    - [prefix_caching=enabled, workers=3] - [link](experiments/vllm_runs/enable_prefix_caching/three_workers)
     
 
 
